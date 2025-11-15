@@ -1,0 +1,25 @@
+Predictive Model Performance Report
+==================================================
+Timestamp: 2025-11-15 23:35:57
+
+MODEL: Random Forest Classifier
+Accuracy: 0.9474
+F1-Score: 0.9286
+
+Classification Report:
+              precision    recall  f1-score   support
+
+        High       0.93      0.93      0.93        42
+         Low       0.96      0.96      0.96        72
+
+    accuracy                           0.95       114
+   macro avg       0.94      0.94      0.94       114
+weighted avg       0.95      0.95      0.95       114
+
+Confusion Matrix:
+[[39  3]
+ [ 3 69]]
+
+Interpretation:
+- High Priority (Malignant): Critical issues requiring immediate attention
+- Low Priority (Benign): Normal issues that can be handled routinely
